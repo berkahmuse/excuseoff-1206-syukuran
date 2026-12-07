@@ -17,6 +17,7 @@ def build_entry() -> str:
     entry = f"{SETUP} {TURN}"
     assert 1 <= len(entry) <= 180, len(entry)
     assert "\n" not in entry and entry == entry.strip()
+    assert entry.endswith("but me."), "punchline must land last"
     return entry
 
 
