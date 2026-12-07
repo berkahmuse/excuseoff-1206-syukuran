@@ -1,0 +1,1 @@
+I pointed the health check at a screenshot of the homepage; it passed all night, while production served 500s to everyone but me.
